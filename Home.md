@@ -10,7 +10,7 @@
 | Orbitrap Fusion Lumos           |          | 1      | 1     |       |      |      |           |                 |
 | Orbitrap Fusion Lumos Tribrid   | 1        | 2      |       |       |      | 1    | 1         |                 |
 | Orbitrap Fusion Tribrid         | 1        |        |       |       | 1    |      |           |                 |
-| Q Exactive                      | 1        |        |       |       |      | 1    |           |                 |
+| Q Exactive                      | 1        |        |       |       | 1    | 1    |           |                 |
 | Q Exactive HF                   |          |        |       |       |      |      | 1         |                 |
 | Q Exactive Plus                 |          |        |       | 1     |      |      | 1         | 1               |
 | timsTOF HT                      |          |        | 1     |       |      |      |           |                 |
