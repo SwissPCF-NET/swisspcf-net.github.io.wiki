@@ -12,6 +12,7 @@
 | Q Exactive HF                   |          |        |       |       |      |      | 1         |                 |
 | Q Exactive Plus                 |          |        |       |       |      |      |           | 1               |
 | Stellar                         |          |        |       | 1     |      |      |           |                 |
+| timsTOF flex                    | 1        |        |       |       |      |      |           |                 |
 | timsTOF HT                      | 1        |        | 2     |       |      |      |           |                 |
 | timsTOF Pro                     |          |        |       |       | 1    |      |           |                 |
 | timsTOF Ultra 2                 |          | 1      |       |       |      |      |           |                 |
