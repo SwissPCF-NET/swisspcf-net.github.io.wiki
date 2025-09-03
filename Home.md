@@ -5,7 +5,7 @@
 | Orbitrap Ascend Tribrid         | 1        |        |       |       |      | 1    |           |                 |
 | Orbitrap Astral                 | 1        |        | 1     | 1     |      |      |           |                 |
 | Orbitrap Eclipse Tribrid        |          | 1      |       |       |      |      |           |                 |
-| Orbitrap Exploris 480           | 2        |        |       | 1     | 1    | 1    |           |                 |
+| Orbitrap Exploris 480           | 2        | 2      |       | 1     | 1    | 1    |           |                 |
 | Orbitrap Fusion Lumos Tribrid   | 1        | 1      | 1     |       |      | 1    | 1         |                 |
 | Orbitrap Fusion Tribrid         |          |        |       |       | 1    |      |           | 1               |
 | Q Exactive                      | 1        |        |       |       |      | 1    |           |                 |
