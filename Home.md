@@ -3,7 +3,7 @@
 | Instrument                      | UZH/ETHZ | UNIBAS | UNIBE | UNIFR | UNIL | EPFL | PCF UNIGE | ChembioMS UNIGE |
 |---------------------------------|----------|--------|-------|-------|------|------|-----------|-----------------|
 | Orbitrap Ascend Tribrid         | 1        |        |       |       |      | 1    |           |                 |
-| Orbitrap Astral                 | 1        |        | 1     | 1     |      |      |           |                 |
+| Orbitrap Astral                 | 1        |        | 1     | 1     | 1    |      |           |                 |
 | Orbitrap Eclipse Tribrid        |          | 1      |       |       |      |      |           |                 |
 | Orbitrap Exploris 480           | 2        | 2      |       | 1     | 1    | 1    |           |                 |
 | Orbitrap Fusion Lumos Tribrid   |          | 1      | 1     |       |      | 1    | 1         |                 |
